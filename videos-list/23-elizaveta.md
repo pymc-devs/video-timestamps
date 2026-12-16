@@ -13,9 +13,19 @@ Discourse Discussion
 https://discourse.pymc.io/t/building-an-ordered-logistic-regression-model-for-toxicity-prediction-by-elizaveta-semenova/5953
 
 ## Timestamps
-- 0:00 Start of event
-- x:xx 
-- x:xx
+- 0:00 Introduction to DILI 
+- 1:11 The Bayesian approach
+- 3:38 Model Overview
+- 4:51 Data Structure
+- 8:35 Bayesian model setup
+- 12:00 Code implementation
+- 14:04 Data preprocessing
+- 17:43 Building the model
+- 24:04 Model convergence
+- 27:36 Posterior checks
+- 30:26 Compound visualization
+- 32:17 Test data prediction
+- 35:10 Conclusion and resources
 
 ## Note: help us add timestamps here
 https://github.com/pymc-devs/video-timestamps
